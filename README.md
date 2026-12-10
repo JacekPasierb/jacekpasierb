@@ -76,7 +76,7 @@ Full Stack Developer
 
 Website with custom CMS, admin panel, chatbot FAQ, photo gallery and MongoDB integration.
 
-🌐 [https://ludwinek.pl](https://xn--wdkowanie-ludwin-mec.pl/)
+🌐 [Live Łowisko](https://xn--wdkowanie-ludwin-mec.pl/)
 
 ---
 

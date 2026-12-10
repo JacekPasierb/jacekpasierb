@@ -76,7 +76,7 @@ Full Stack Developer
 
 Website with custom CMS, admin panel, chatbot FAQ, photo gallery and MongoDB integration.
 
-🌐 https://ludwinek.pl
+🌐 [https://ludwinek.pl](https://xn--wdkowanie-ludwin-mec.pl/)
 
 ---
 
@@ -86,7 +86,7 @@ Frontend Developer
 
 Commercial website developed in React.
 
-🌐 https://pokrecona.pl
+🌐 The original site is no longer live.
 
 ---
 
